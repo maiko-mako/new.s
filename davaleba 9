@@ -1,0 +1,36 @@
+for (let i = 2; i <= 8; i++) {
+    console.log(i);
+}
+for (let i = 5; i <= 35; i += 4) {
+    console.log(i);
+}
+let product = 1;
+for (let i = 3; i <= 8; i++) {
+    product *= i;
+}
+console.log("ნამრავლი:", product);
+const person = {
+    firstName: "გიორგი",
+    lastName: "ბერიძე",
+    age: 20
+    ;
+console.log(person.firstName + " " + person.lastName);
+if (person.age < 18) {
+    console.log("არასწრულწლოვანია");
+} else {
+    console.log("სრულწლოვანია");
+if (person.age < 18) {
+    console.log("არასწრულწლოვანია");
+} else {
+    console.log("სრულწლოვანია");
+    const fruits = ["Apple", "Banana", "Orange"];
+fruits.forEach(fruit => console.log(fruit));
+fruits.unshift("Grapes"); // ამატებს თავში
+fruits.push("Pineapples"); // ამატებს ბოლოში
+console.log(fruits);
+let sum = 0;
+for (let i = 1; i <= 34; i++) {
+    sum += i;
+}
+console.log("ჯამი:", sum);
+
